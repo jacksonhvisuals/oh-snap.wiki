@@ -5,7 +5,7 @@
 
 After installing the plugin from the marketplace (or compiling it yourself, but we won't go into that here), begin by ensuring that the plugin is enabled.
 
-<img width="1224" height="1004" alt="Screenshot 2025-11-20 at 17 22 00" src="https://github.com/user-attachments/assets/b54a7471-cccd-4852-a13d-e4a5fcdf6a05" />
+<img width="auto" height="auto" alt="Screenshot 2025-11-20 at 17 22 00" src="https://github.com/user-attachments/assets/b54a7471-cccd-4852-a13d-e4a5fcdf6a05" />
 
 Then, you should see the entries in the Level Editor Context Snapping submenu show up when you have two actors selected.
 
