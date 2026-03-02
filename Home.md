@@ -18,7 +18,7 @@ To use these snapping commands:
 3. Under the "Snapping" submenu, you will find these commands listed as "Snap to", plus the Actor name. For example, if you select two actors, one called "Sphere" and one called "Cone", selecting "Snap to Sphere" will snap the **Cone** to the **Sphere**. Similarly, selecting the "Snap to Cone" will snap the **Sphere** to the **Cone**.
 
 ### How do I use Keyboard Shortcuts?
-You can find the Keyboard Shortcuts and customize their bindings by going to **Editor Preferences** and searching for "Oh Snap".
+You can find the Keyboard Shortcuts and customize their bindings by going to **Editor Preferences** and searching for "Snap A to B" (or "Snap B to A").
 
 ### How do I customize the Snapping behavior?
-To customize what Transform components are included when snapping Actors to each other (such as excluding either Rotation or Translation), go to `Editor Preferences -> Level Editor -> Snapping`. 
+To customize what Transform components are included when snapping Actors to each other (such as excluding T/R/S or specific channels), go to `Editor Preferences -> Level Editor -> Snapping`, or more easily, hold down `Alt` (Opt on Mac) to see the Snapping Options window prior to snapping.
